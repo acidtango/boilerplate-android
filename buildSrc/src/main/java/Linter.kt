@@ -1,4 +1,4 @@
 object Linter {
-    const val ktlintVersion =  "10.3.0"
+    const val ktlintVersion =  "15.0.1"
     const val ktlint = "org.jlleitschuh.gradle.ktlint"
 }
